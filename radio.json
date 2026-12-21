@@ -2,11 +2,11 @@
   "artist": "Darrell Clayborn",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "",
+    "title": "How Could You?",
     "artist": "Darrell Clayborn",
-    "album": "",
-    "cover": "",
-    "audioSrc": "",
+    "album": "Heartbroke Fool",
+    "cover": "images/covers/darrell-clayborn-how-could-you-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/lmehqitsgxomxexzgznxc/darell-clayborn-how-could-you-MP3-mastered.mp3?rlkey=g8el2eyc2m8ky6ymdlqt0f1tp&st=hpk4medw&raw=1",
     "videos": []
   },
   "tracks": []

@@ -1,11 +1,11 @@
 {
-  "title": "New Music Coming Soon",
+  "title": "How Could You?",
   "artist": "Darrell Clayborn",
-  "album": "",
+  "album": "Heartbroke Fool",
   "type": "Latest Single",
-  "cover": "",
-  "image": "",
-  "audio": "",
-  "audioSrc": "",
+  "cover": "images/covers/darrell-clayborn-how-could-you-cover.png",
+  "image": "images/covers/darrell-clayborn-how-could-you-cover.png",
+  "audio": "https://www.dropbox.com/scl/fi/lmehqitsgxomxexzgznxc/darell-clayborn-how-could-you-MP3-mastered.mp3?rlkey=g8el2eyc2m8ky6ymdlqt0f1tp&st=hpk4medw&raw=1",
+  "audioSrc": "https://www.dropbox.com/scl/fi/lmehqitsgxomxexzgznxc/darell-clayborn-how-could-you-MP3-mastered.mp3?rlkey=g8el2eyc2m8ky6ymdlqt0f1tp&st=hpk4medw&raw=1",
   "videos": []
 }

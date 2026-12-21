@@ -5,8 +5,8 @@
     "title": "What'd I Do?",
     "artist": "Darrell Clayborn",
     "album": "Heartbroke Fool",
-    "trackNumber": 99,
-    "albumOrder": 99,
+    "trackNumber": 1,
+    "albumOrder": 1,
     "albumCover": "images/covers/darrell-clayborn-heartbroke-fool-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
@@ -18,7 +18,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "darrell-clayborn-dead-man-walking",
@@ -28,7 +32,7 @@
     "album": "Heartbroke Fool",
     "trackNumber": 2,
     "albumOrder": 2,
-    "albumCover": "",
+    "albumCover": "images/covers/darrell-clayborn-heartbroke-fool-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/darrell-clayborn-dead-man-walking-cover.png",
@@ -39,7 +43,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "darrell-clayborn-i-ll-come-home-early",
@@ -49,7 +57,7 @@
     "album": "Heartbroke Fool",
     "trackNumber": 3,
     "albumOrder": 3,
-    "albumCover": "",
+    "albumCover": "images/covers/darrell-clayborn-heartbroke-fool-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/darrell-clayborn-i-ll-come-home-early-cover.png",
@@ -60,7 +68,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "darrell-clayborn-how-could-you",
@@ -70,7 +82,7 @@
     "album": "Heartbroke Fool",
     "trackNumber": 4,
     "albumOrder": 4,
-    "albumCover": "",
+    "albumCover": "images/covers/darrell-clayborn-heartbroke-fool-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/darrell-clayborn-how-could-you-cover.png",
@@ -81,6 +93,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
