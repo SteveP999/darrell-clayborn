@@ -107,7 +107,7 @@
     "album": "Heartbroke Fool",
     "trackNumber": 5,
     "albumOrder": 5,
-    "albumCover": "",
+    "albumCover": "images/covers/darrell-clayborn-heartbroke-fool-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/darrell-clayborn-you-used-to-like-that-about-me-cover.png",
@@ -118,6 +118,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
